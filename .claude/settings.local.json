@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda run *)",
+      "Bash(export KMP_DUPLICATE_LIB_OK=TRUE)"
+    ]
+  }
+}

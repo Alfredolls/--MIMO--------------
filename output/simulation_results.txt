@@ -1,0 +1,43 @@
+============================================================
+  MIMO-OFDM Wireless Link Simulation Results
+============================================================
+
+System Config:
+  MIMO: 4x4
+  OFDM: 256 SC, CP=64
+  Modulation: QPSK
+  Channel: EPA
+  AI: Enabled
+
+Frames: 30
+SNR: [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30] dB
+
+============================================================
+  BER Results
+============================================================
+  SNR=  0dB | LDPC: 1.60e-01 | Uncoded: 1.66e-01
+  SNR=  3dB | LDPC: 8.52e-02 | Uncoded: 1.09e-01
+  SNR=  6dB | LDPC: 3.05e-02 | Uncoded: 6.19e-02
+  SNR=  9dB | LDPC: 1.05e-02 | Uncoded: 2.63e-02
+  SNR= 12dB | LDPC: 4.42e-03 | Uncoded: 1.42e-02
+  SNR= 15dB | LDPC: 2.42e-03 | Uncoded: 6.00e-03
+  SNR= 18dB | LDPC: 1.26e-03 | Uncoded: 3.18e-03
+  SNR= 21dB | LDPC: 1.95e-03 | Uncoded: 2.82e-03
+  SNR= 24dB | LDPC: 2.11e-03 | Uncoded: 2.52e-03
+  SNR= 27dB | LDPC: 1.25e-05 | Uncoded: 1.88e-05
+  SNR= 30dB | LDPC: 2.51e-06 | Uncoded: 1.25e-06
+
+============================================================
+  Channel Estimation NMSE (dB)
+============================================================
+  SNR=  0dB | LS: -4.80 | MMSE: -5.00 | AI: -9.40
+  SNR=  3dB | LS: -7.40 | MMSE: -7.50 | AI: -9.20
+  SNR=  6dB | LS: -10.50 | MMSE: -10.60 | AI: -9.20
+  SNR=  9dB | LS: -13.90 | MMSE: -14.00 | AI: -9.30
+  SNR= 12dB | LS: -16.80 | MMSE: -16.90 | AI: -9.70
+  SNR= 15dB | LS: -19.70 | MMSE: -19.80 | AI: -9.10
+  SNR= 18dB | LS: -22.90 | MMSE: -23.00 | AI: -9.30
+  SNR= 21dB | LS: -25.50 | MMSE: -25.60 | AI: -9.50
+  SNR= 24dB | LS: -28.40 | MMSE: -28.50 | AI: -9.50
+  SNR= 27dB | LS: -31.50 | MMSE: -31.60 | AI: -9.40
+  SNR= 30dB | LS: -34.60 | MMSE: -34.70 | AI: -8.90
